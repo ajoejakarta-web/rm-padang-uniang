@@ -1,7 +1,10 @@
 import axios from 'axios';
 
 // Google Apps Script API URL
-const APPS_SCRIPT_URL = import.meta.env.VITE_API_URL;
+const APPS_SCRIPT_URL =
+'https://script.google.com/macros/s/AKfycbyvy6dzqBPiwY_zR7sNgBaMKHf304_20J_YZQ18UM1xkff-iNqYJC7Wq0vvNVC23xp8DA/exec';
+
+console.log('API URL:', APPS_SCRIPT_URL);
 
 const api = axios.create({
   baseURL: APPS_SCRIPT_URL,
